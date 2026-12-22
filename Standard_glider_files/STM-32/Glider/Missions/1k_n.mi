@@ -29,6 +29,11 @@ sensor: u_use_current_correction(nodim)  2  #  0 calculate, but do not use m_wat
 
 sensor: u_use_file_compression(bool)     1  # 0 disables compression, 1 enables compression
 
+sensor: u_low_power_cycle_time(sec)     -1  # in, num of secs/cycle on glider processor
+                                            # during low power mode (dive/climbs),
+                                            # <=0 disables low power mode
+
+
 #sensor: u_abort_max_burn_time(sec)    43200 # 12 hours Always drop the weight after this time (only comment in if flying in Antarctica)
 
 #ALTIMETER SETTINGS
